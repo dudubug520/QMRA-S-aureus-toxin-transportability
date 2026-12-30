@@ -1,0 +1,55 @@
+"pH","aw","T","type","P_threshold","P_conditioned","regime","overestimate"
+5,0.86,10,"SEA",1,0.368614378726982,"cold T=10",TRUE
+6,0.86,10,"SEA",1,0.000229407730024275,"cold T=10",TRUE
+7,0.86,10,"SEA",1,7.21578605164279e-09,"cold T=10",TRUE
+5,0.93,10,"SEA",1,0.000605796838254164,"cold T=10",TRUE
+6,0.93,10,"SEA",1,9.57630408853428e-05,"cold T=10",TRUE
+7,0.93,10,"SEA",1,1.210693452565e-06,"cold T=10",TRUE
+5,0.99,10,"SEA",1,5.49564636577265e-13,"cold T=10",TRUE
+6,0.99,10,"SEA",1,7.07120517943484e-10,"cold T=10",TRUE
+7,0.99,10,"SEA",1,7.27970741501177e-08,"cold T=10",TRUE
+5,0.86,20,"SEA",1,0.000855636778641772,"boundary a_W=0.86",TRUE
+6,0.86,20,"SEA",1,6.02213697431335e-05,"boundary a_W=0.86",TRUE
+7,0.86,20,"SEA",1,3.38873864916219e-07,"boundary a_W=0.86",TRUE
+5,0.93,20,"SEA",1,0.0173970864053748,"boundary pH=5.0 (T=20)",TRUE
+6,0.93,20,"SEA",1,0.333570434057176,"permissive",TRUE
+7,0.93,20,"SEA",1,0.530995580574453,"permissive",TRUE
+5,0.99,20,"SEA",1,4.58793294834338e-05,"boundary pH=5.0 (T=20)",TRUE
+6,0.99,20,"SEA",1,0.913519044391657,"permissive",TRUE
+7,0.99,20,"SEA",1,0.999994860810312,"permissive",TRUE
+5,0.86,30,"SEA",1,1.56120571457993e-05,"boundary a_W=0.86",TRUE
+6,0.86,30,"SEA",1,0.000196418622458954,"boundary a_W=0.86",TRUE
+7,0.86,30,"SEA",1,0.000197755693895873,"boundary a_W=0.86",TRUE
+5,0.93,30,"SEA",1,0.865361649952655,"permissive",TRUE
+6,0.93,30,"SEA",1,0.999969243459819,"permissive",TRUE
+7,0.93,30,"SEA",1,0.999999924005065,"permissive",TRUE
+5,0.99,30,"SEA",1,0.99997899544008,"permissive",TRUE
+6,0.99,30,"SEA",1,0.99999999999949,"permissive",FALSE
+7,0.99,30,"SEA",1,1,"permissive",FALSE
+5,0.86,10,"SEB",1,0,"cold T=10",TRUE
+6,0.86,10,"SEB",1,0,"cold T=10",TRUE
+7,0.86,10,"SEB",1,0,"cold T=10",TRUE
+5,0.93,10,"SEB",1,0,"cold T=10",TRUE
+6,0.93,10,"SEB",1,0,"cold T=10",TRUE
+7,0.93,10,"SEB",1,0,"cold T=10",TRUE
+5,0.99,10,"SEB",1,0,"cold T=10",TRUE
+6,0.99,10,"SEB",1,0,"cold T=10",TRUE
+7,0.99,10,"SEB",1,0,"cold T=10",TRUE
+5,0.86,20,"SEB",1,0,"boundary a_W=0.86",TRUE
+6,0.86,20,"SEB",1,0,"boundary a_W=0.86",TRUE
+7,0.86,20,"SEB",1,0,"boundary a_W=0.86",TRUE
+5,0.93,20,"SEB",1,0,"boundary pH=5.0 (T=20)",TRUE
+6,0.93,20,"SEB",1,0,"permissive",TRUE
+7,0.93,20,"SEB",1,0,"permissive",TRUE
+5,0.99,20,"SEB",1,0,"boundary pH=5.0 (T=20)",TRUE
+6,0.99,20,"SEB",1,0,"permissive",TRUE
+7,0.99,20,"SEB",1,0,"permissive",TRUE
+5,0.86,30,"SEB",1,0,"boundary a_W=0.86",TRUE
+6,0.86,30,"SEB",1,0,"boundary a_W=0.86",TRUE
+7,0.86,30,"SEB",1,0,"boundary a_W=0.86",TRUE
+5,0.93,30,"SEB",1,0,"permissive",TRUE
+6,0.93,30,"SEB",1,0,"permissive",TRUE
+7,0.93,30,"SEB",1,0,"permissive",TRUE
+5,0.99,30,"SEB",1,0,"permissive",TRUE
+6,0.99,30,"SEB",1,0,"permissive",TRUE
+7,0.99,30,"SEB",1,0,"permissive",TRUE
